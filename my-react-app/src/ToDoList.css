@@ -1,0 +1,111 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+h1{
+  color: #f8d7f1; 
+  text-shadow: 3px 3px 6px rgba(180, 27, 155, 0.8);
+  font-size: 46px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px; 
+  flex-grow: 1;
+}
+
+.task-text {
+  font-size: 16px;
+  flex-grow: 1;
+  text-align: left;
+  font-size: 16px;
+  padding-left: 20px;
+  
+}
+
+.task-text.completed {
+  text-decoration: line-through;
+  color: gray;
+  opacity: 0.6;
+}
+
+.icon-btn {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.icon-btn img {
+  width: 20px;
+  height: 20px;
+}
+
+.add-task{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.custom-input {
+  background-color: #ffe6f3;
+  color: #b20063;
+  border: 2px solid rgb(235, 137, 235);
+  border-radius: 5px;
+  padding: 10px 15px;
+  font-size: 16px;
+  box-shadow: 0 0 10px rgba(255, 105, 180, 0.4);
+  outline: none;
+  transition: box-shadow 0.3s; 
+}
+
+.custom-input:focus {
+  box-shadow: 0 0 5px rgba(141, 64, 131, 0.5);
+}
+.add-task-btn, .remove-task-btn{
+  background-color: #f8c8ec; 
+  color: #c759b5;
+  border: 2px solid rgb(224, 135, 224);
+  border-radius: 5px;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(255, 105, 180, 0.6); 
+  transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.add-task-btn:hover{
+  background-color: #f48ac2; 
+  box-shadow: 0 0 15px rgba(255, 105, 180, 0.8);
+}
+
+
+
+.remove-task-btn:hover{
+  background-color: #f48ac2; 
+  box-shadow: 0 0 15px rgba(255, 105, 180, 0.8);
+}
+
+
+.custom-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff0f5; 
+  color: #d10e76;
+  box-shadow: 0 4px 6px rgba(255, 105, 180, 0.4); 
+  border-radius: 8px;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  font-family: sans-serif;
+}
