@@ -2,8 +2,11 @@ import { useState, useEffect } from 'react'
 import './ToDoList.css'
 import completeicon from './images/completeicon.svg'
 import deleteicon from './images/deleteicon.svg'
+import { useTheme } from './ThemeContext'
+import ThemeToggle from './themeToggle'
 
 function ToDoList() {
+const { Theme } = useTheme();
 // Завантажуємо завдання з localStorage або ставимо порожній масив
     const [tasks, setTasks] = useState(() => {
     const savedTasks = localStorage.getItem('tasks');
@@ -57,6 +60,7 @@ function ToDoList() {
   return (
     <div>
       <h1>To-Do List</h1>
+      <ThemeToggle />
       <div className="add-task">
         <input 
       type="text"
